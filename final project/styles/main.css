@@ -1,0 +1,99 @@
+/*
+Author: Mark Francis
+Date: 04/19/2026
+Description: Final Project Styles
+*/
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+/* Header */
+header {
+    background-color: orange;
+    padding: 1em;
+    text-align: center;
+}
+
+/* Navigation */
+nav {
+    background-color: black;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav li {
+    flex: 1;
+}
+
+nav a {
+    display: block;
+    padding: 1em;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: green;
+}
+
+/* Current page highlight */
+.current {
+    background-color: green;
+}
+
+/* Layout */
+main {
+    padding: 1em;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Images */
+main img {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    margin: 10px;
+}
+
+/* Video */
+video {
+    width: 300px;
+    max-width: 100%;
+    margin-top: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 1em;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+    nav ul {
+        flex-direction: column;
+    }
+
+    main img {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    video {
+        width: 100%;
+        max-width: 320px;
+    }
+}
